@@ -1,0 +1,27 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f0fdf4; color: #14532d; }
+.auth-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; background: linear-gradient(135deg,#16a34a,#14532d); }
+.auth-card { background: white; padding: 30px; border-radius: 20px; width: 100%; max-width: 380px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,.2); }
+.logo { font-size: 32px; }
+.auth-card input, .card input, .card select { width: 100%; padding: 12px; margin: 6px 0; border: 1px solid #ddd; border-radius: 12px; }
+button { background: #16a34a; color: white; border: none; padding: 12px 16px; border-radius: 12px; cursor: pointer; font-weight: 700; }
+button:hover { background: #15803d; }
+.auth-card span { display: block; margin-top: 12px; color: #16a34a; cursor: pointer; font-size: 14px; }
+.app { max-width: 650px; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; font-size: 22px; margin: 10px 0; }
+.balance-card { background: linear-gradient(135deg,#16a34a,#14532d); color: white; padding: 22px; border-radius: 20px; }
+.balance-card h1 { margin: 5px 0; font-size: 38px; }
+.stats { display: flex; gap: 16px; opacity: .9; }
+.broke { background: rgba(255,255,255,.2); padding: 10px; border-radius: 12px; }
+.card { background: white; padding: 18px; border-radius: 18px; margin-top: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.05); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.row input, .row select { flex: 1; min-width: 120px; }
+.toggle button { background: #eee; color: #333; }
+.toggle .active.green { background: #16a34a; color: white; }
+.toggle .active.red { background: #dc2626; color: white; }
+.bar { height: 12px; background: #e5e7eb; border-radius: 10px; overflow: hidden; margin: 8px 0; }
+.bar div { height: 100%; background: #facc15; }
+.tx { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+.tx small { color: #777; display: block; }
+.tx button { background: transparent; color: #999; padding: 4px 8px; }
+.loading { text-align: center; padding: 60px; }
