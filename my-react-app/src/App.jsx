@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = "http://localhost:8000"; // change to your Render URL when deployed
+const API = "https://akiba-frontend.onrender.com";
 const CATS = ["HELB","Pocket Money","Side Hustle","Fare","Food","Bundles","Hair","Shopping","Snacks","Going Out","Other"];
 
 export default function App() {
